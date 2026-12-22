@@ -1,0 +1,42 @@
+<?php
+use App\Http\Controllers\Moeis\PengurusanProfilMuridController;
+use Illuminate\Support\Facades\Route;
+
+Route::prefix('profil-murid')->name('profil-murid.')->controller(PengurusanProfilMuridController::class)->group(function () {
+    Route::get('/', 'index')->name('index');
+    Route::get('/pendaftaran', 'show')->defaults('page','pendaftaran')->name('pendaftaran');
+    Route::get('/pendaftaran/eksport', 'export')->defaults('page','pendaftaran')->name('pendaftaran.export');
+    Route::post('/pendaftaran', 'store')->defaults('page','pendaftaran')->name('pendaftaran.store');
+    Route::put('/pendaftaran/{record}', 'update')->defaults('page','pendaftaran')->name('pendaftaran.update');
+    Route::delete('/pendaftaran/{record}', 'destroy')->defaults('page','pendaftaran')->name('pendaftaran.destroy');
+    Route::get('/data-khas', 'show')->defaults('page','data-khas')->name('data-khas');
+    Route::get('/data-khas/eksport', 'export')->defaults('page','data-khas')->name('data-khas.export');
+    Route::post('/data-khas', 'store')->defaults('page','data-khas')->name('data-khas.store');
+    Route::put('/data-khas/{record}', 'update')->defaults('page','data-khas')->name('data-khas.update');
+    Route::delete('/data-khas/{record}', 'destroy')->defaults('page','data-khas')->name('data-khas.destroy');
+    Route::get('/penjaga', 'show')->defaults('page','penjaga')->name('penjaga');
+    Route::get('/penjaga/eksport', 'export')->defaults('page','penjaga')->name('penjaga.export');
+    Route::post('/penjaga', 'store')->defaults('page','penjaga')->name('penjaga.store');
+    Route::put('/penjaga/{record}', 'update')->defaults('page','penjaga')->name('penjaga.update');
+    Route::delete('/penjaga/{record}', 'destroy')->defaults('page','penjaga')->name('penjaga.destroy');
+    Route::get('/kehadiran', 'show')->defaults('page','kehadiran')->name('kehadiran');
+    Route::get('/kehadiran/eksport', 'export')->defaults('page','kehadiran')->name('kehadiran.export');
+    Route::post('/kehadiran', 'store')->defaults('page','kehadiran')->name('kehadiran.store');
+    Route::put('/kehadiran/{record}', 'update')->defaults('page','kehadiran')->name('kehadiran.update');
+    Route::delete('/kehadiran/{record}', 'destroy')->defaults('page','kehadiran')->name('kehadiran.destroy');
+    Route::get('/peralihan', 'show')->defaults('page','peralihan')->name('peralihan');
+    Route::get('/peralihan/eksport', 'export')->defaults('page','peralihan')->name('peralihan.export');
+    Route::post('/peralihan', 'store')->defaults('page','peralihan')->name('peralihan.store');
+    Route::put('/peralihan/{record}', 'update')->defaults('page','peralihan')->name('peralihan.update');
+    Route::delete('/peralihan/{record}', 'destroy')->defaults('page','peralihan')->name('peralihan.destroy');
+    Route::get('/pelaporan', 'show')->defaults('page','pelaporan')->name('pelaporan');
+    Route::get('/pelaporan/eksport', 'export')->defaults('page','pelaporan')->name('pelaporan.export');
+    Route::post('/pelaporan', 'store')->defaults('page','pelaporan')->name('pelaporan.store');
+    Route::put('/pelaporan/{record}', 'update')->defaults('page','pelaporan')->name('pelaporan.update');
+    Route::delete('/pelaporan/{record}', 'destroy')->defaults('page','pelaporan')->name('pelaporan.destroy');
+    Route::get('/arkib', 'show')->defaults('page','arkib')->name('arkib');
+    Route::get('/arkib/eksport', 'export')->defaults('page','arkib')->name('arkib.export');
+    Route::post('/arkib', 'store')->defaults('page','arkib')->name('arkib.store');
+    Route::put('/arkib/{record}', 'update')->defaults('page','arkib')->name('arkib.update');
+    Route::delete('/arkib/{record}', 'destroy')->defaults('page','arkib')->name('arkib.destroy');
+});

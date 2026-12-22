@@ -1,0 +1,48 @@
+<?php
+use App\Http\Controllers\Moeis\PengurusanKemasukanController;
+use Illuminate\Support\Facades\Route;
+
+Route::prefix('kemasukan')->name('kemasukan.')->controller(PengurusanKemasukanController::class)->group(function () {
+    Route::get('/', 'index')->name('index');
+    Route::get('/penerimaan', 'show')->defaults('page','penerimaan')->name('penerimaan');
+    Route::get('/penerimaan/eksport', 'export')->defaults('page','penerimaan')->name('penerimaan.export');
+    Route::get('/penerimaan/{record}/surat', 'letter')->defaults('page','penerimaan')->name('penerimaan.letter');
+    Route::post('/penerimaan', 'store')->defaults('page','penerimaan')->name('penerimaan.store');
+    Route::put('/penerimaan/{record}', 'update')->defaults('page','penerimaan')->name('penerimaan.update');
+    Route::delete('/penerimaan/{record}', 'destroy')->defaults('page','penerimaan')->name('penerimaan.destroy');
+    Route::get('/saringan', 'show')->defaults('page','saringan')->name('saringan');
+    Route::get('/saringan/eksport', 'export')->defaults('page','saringan')->name('saringan.export');
+    Route::get('/saringan/{record}/surat', 'letter')->defaults('page','saringan')->name('saringan.letter');
+    Route::post('/saringan', 'store')->defaults('page','saringan')->name('saringan.store');
+    Route::put('/saringan/{record}', 'update')->defaults('page','saringan')->name('saringan.update');
+    Route::delete('/saringan/{record}', 'destroy')->defaults('page','saringan')->name('saringan.destroy');
+    Route::get('/pemadanan', 'show')->defaults('page','pemadanan')->name('pemadanan');
+    Route::get('/pemadanan/eksport', 'export')->defaults('page','pemadanan')->name('pemadanan.export');
+    Route::get('/pemadanan/{record}/surat', 'letter')->defaults('page','pemadanan')->name('pemadanan.letter');
+    Route::post('/pemadanan', 'store')->defaults('page','pemadanan')->name('pemadanan.store');
+    Route::put('/pemadanan/{record}', 'update')->defaults('page','pemadanan')->name('pemadanan.update');
+    Route::delete('/pemadanan/{record}', 'destroy')->defaults('page','pemadanan')->name('pemadanan.destroy');
+    Route::get('/kelulusan', 'show')->defaults('page','kelulusan')->name('kelulusan');
+    Route::get('/kelulusan/eksport', 'export')->defaults('page','kelulusan')->name('kelulusan.export');
+    Route::get('/kelulusan/{record}/surat', 'letter')->defaults('page','kelulusan')->name('kelulusan.letter');
+    Route::post('/kelulusan', 'store')->defaults('page','kelulusan')->name('kelulusan.store');
+    Route::put('/kelulusan/{record}', 'update')->defaults('page','kelulusan')->name('kelulusan.update');
+    Route::delete('/kelulusan/{record}', 'destroy')->defaults('page','kelulusan')->name('kelulusan.destroy');
+    Route::get('/penawaran', 'show')->defaults('page','penawaran')->name('penawaran');
+    Route::get('/penawaran/eksport', 'export')->defaults('page','penawaran')->name('penawaran.export');
+    Route::get('/penawaran/{record}/surat', 'letter')->defaults('page','penawaran')->name('penawaran.letter');
+    Route::post('/penawaran', 'store')->defaults('page','penawaran')->name('penawaran.store');
+    Route::put('/penawaran/{record}', 'update')->defaults('page','penawaran')->name('penawaran.update');
+    Route::delete('/penawaran/{record}', 'destroy')->defaults('page','penawaran')->name('penawaran.destroy');
+    Route::get('/rayuan', 'show')->defaults('page','rayuan')->name('rayuan');
+    Route::get('/rayuan/eksport', 'export')->defaults('page','rayuan')->name('rayuan.export');
+    Route::get('/rayuan/{record}/surat', 'letter')->defaults('page','rayuan')->name('rayuan.letter');
+    Route::post('/rayuan', 'store')->defaults('page','rayuan')->name('rayuan.store');
+    Route::put('/rayuan/{record}', 'update')->defaults('page','rayuan')->name('rayuan.update');
+    Route::delete('/rayuan/{record}', 'destroy')->defaults('page','rayuan')->name('rayuan.destroy');
+    Route::get('/penyerapan', 'show')->defaults('page','penyerapan')->name('penyerapan');
+    Route::get('/penyerapan/eksport', 'export')->defaults('page','penyerapan')->name('penyerapan.export');
+    Route::post('/penyerapan', 'store')->defaults('page','penyerapan')->name('penyerapan.store');
+    Route::put('/penyerapan/{record}', 'update')->defaults('page','penyerapan')->name('penyerapan.update');
+    Route::delete('/penyerapan/{record}', 'destroy')->defaults('page','penyerapan')->name('penyerapan.destroy');
+});
